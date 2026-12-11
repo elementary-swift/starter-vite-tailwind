@@ -7,6 +7,7 @@ export default defineConfig({
     tailwindcss(),
     swiftWasm({
       useEmbeddedSDK: true,
+      js: { wasiRuntime: "uwasi" },
     }),
   ],
 });
